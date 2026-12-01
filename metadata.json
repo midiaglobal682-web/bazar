@@ -1,0 +1,6 @@
+{
+  "name": "Bazar e Papelaria Maricá",
+  "description": "Loja digital oficial da Bazar e Papelaria Maricá em Mogi das Cruzes - SP. Papelaria, material escolar, cadernos, mochilas, brinquedos e bazar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
